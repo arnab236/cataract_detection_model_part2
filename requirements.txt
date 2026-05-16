@@ -1,0 +1,70 @@
+# # flask
+# # opencv-python
+# # numpy
+# # scikit-learn
+# # scikit-image
+# # tensorflow
+# # keras
+# # pillow
+# # matplotlib
+# # joblib
+
+# # tensorflow
+# # opencv-python
+# # numpy
+# # scikit-learn
+# # scikit-image
+# # Pillow
+# # matplotlib
+# # joblib
+# # flask
+# # timm
+# # torch
+# # torchvision
+
+# tensorflow-macos
+# tensorflow-metal
+# opencv-python
+# numpy
+# scikit-learn
+# scikit-image
+# Pillow
+# matplotlib
+# joblib
+# flask
+ 
+
+ # ─────────────────────────────────────────────────────
+#  Cataract Eye Detection — Requirements
+#  Works on: Windows / Mac Intel / Mac Apple Silicon / Linux
+#
+#  Install:
+#    pip install -r requirements.txt
+# ─────────────────────────────────────────────────────
+
+# Core ML
+# Apple Silicon (M1/M2/M3) → installs tensorflow-macos + tensorflow-metal
+# All others (Windows / Linux / Mac Intel) → installs standard tensorflow
+tensorflow; sys_platform != 'darwin' or platform_machine != 'arm64'
+tensorflow-macos; sys_platform == 'darwin' and platform_machine == 'arm64'
+tensorflow-metal; sys_platform == 'darwin' and platform_machine == 'arm64'
+
+# Computer Vision
+opencv-python
+numpy
+
+# Classical ML
+scikit-learn
+scikit-image
+
+# Image Processing
+Pillow
+
+# Visualization
+matplotlib
+
+# Model Saving
+joblib
+
+# Web App
+flask
